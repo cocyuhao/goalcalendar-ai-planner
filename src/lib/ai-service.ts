@@ -2,7 +2,7 @@ import { GoalInput, GoalPlan } from '@/types/goal'
 import { generateId } from './utils'
 
 const DEEPSEEK_API_URL = 'https://api.deepseek.com/chat/completions'
-const DEEPSEEK_API_KEY = 'sk-c2c2c6ee4c8748348aec7ef1594549aa'
+const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY || ''
 
 // 添加AI响应的类型定义
 interface AIResponse {
